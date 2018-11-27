@@ -269,3 +269,6 @@
 
 ## V1.00
 * First release
+
+## 2018-11-27
+- Adjust log level for noisy messages that were filling the logs
