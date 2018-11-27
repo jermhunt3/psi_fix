@@ -272,3 +272,6 @@
 
 ## 2018-11-27
 - Adjust log level for noisy messages that were filling the logs
+
+## 2018-11-27
+- Simplify error messages so they are actionable for the end user
