@@ -6,3 +6,5 @@
 # Update the example config with all available options and comments
 
 # Refactor utils to use a single source of truth for default values
+
+# Simplify the CLI by merging the two similar subcommands into one
