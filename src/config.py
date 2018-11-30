@@ -4,3 +4,5 @@
 # Support passing options through the config file as well as CLI
 
 # Update the example config with all available options and comments
+
+# Refactor utils to use a single source of truth for default values
