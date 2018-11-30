@@ -275,3 +275,6 @@
 
 ## 2018-11-27
 - Simplify error messages so they are actionable for the end user
+
+## 2018-11-30
+- Clean up the formatting and run the linter on the changed files
