@@ -284,3 +284,6 @@
 
 ## 2018-12-03
 - Handle the case when the config file exists but is not readable
+
+## 2018-12-03
+- Correct the comparison that was using the wrong operator
