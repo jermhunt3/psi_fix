@@ -281,3 +281,6 @@
 
 ## 2018-12-03
 - Add a smoke test that runs in CI to catch obvious regressions
+
+## 2018-12-03
+- Handle the case when the config file exists but is not readable
