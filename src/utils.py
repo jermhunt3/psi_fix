@@ -8,3 +8,5 @@
 # Fix the memory leak in the long-running worker process
 
 # Handle missing optional field in the response without raising
+
+# Add validation for the config schema before applying settings
