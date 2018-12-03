@@ -278,3 +278,6 @@
 
 ## 2018-11-30
 - Clean up the formatting and run the linter on the changed files
+
+## 2018-12-03
+- Add a smoke test that runs in CI to catch obvious regressions
