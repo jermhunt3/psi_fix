@@ -12,3 +12,5 @@
 # Add validation for the config schema before applying settings
 
 # Correct the default path used when no config file is specified
+
+# Refactor config loading into a separate module for better testability
