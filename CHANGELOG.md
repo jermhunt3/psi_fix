@@ -287,3 +287,6 @@
 
 ## 2018-12-03
 - Correct the comparison that was using the wrong operator
+
+## 2018-12-06
+- Refactor the parser to use a proper state machine instead of regex
