@@ -290,3 +290,6 @@
 
 ## 2018-12-06
 - Refactor the parser to use a proper state machine instead of regex
+
+## 2018-12-06
+- Update the changelog with the fixes included in this release

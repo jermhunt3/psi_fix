@@ -12,3 +12,5 @@
 # Update the license file and add the new third-party notices
 
 # Correct the comparison that was using the wrong operator
+
+# Remove redundant check that was already covered by the validator
