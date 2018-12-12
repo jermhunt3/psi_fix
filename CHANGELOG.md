@@ -293,3 +293,6 @@
 
 ## 2018-12-06
 - Update the changelog with the fixes included in this release
+
+## 2018-12-12
+- Implement a simple metrics endpoint for Prometheus scraping
