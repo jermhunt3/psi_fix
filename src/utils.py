@@ -14,3 +14,5 @@
 # Correct the default path used when no config file is specified
 
 # Refactor config loading into a separate module for better testability
+
+# Update README with installation steps and environment variable documentation
