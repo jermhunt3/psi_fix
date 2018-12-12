@@ -296,3 +296,6 @@
 
 ## 2018-12-12
 - Implement a simple metrics endpoint for Prometheus scraping
+
+## 2018-12-12
+- Remove redundant check that was already covered by the validator
