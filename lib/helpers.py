@@ -4,3 +4,5 @@
 # Update the contributing guide with the new review process
 
 # Refactor the parser to use a proper state machine instead of regex
+
+# Adjust buffer size for the stream reader to reduce memory usage
