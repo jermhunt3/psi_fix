@@ -137,3 +137,5 @@ Some examples are given below:
 - Add integration tests for the new export endpoint
 
 - Bump the dependency to fix the compatibility issue with Python 3.12
+
+- Remove the unused parameter that was left from an old refactor

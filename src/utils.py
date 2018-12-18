@@ -18,3 +18,5 @@
 # Update README with installation steps and environment variable documentation
 
 # Support custom headers in the client for API key or auth tokens
+
+# Simplify the CLI by merging the two similar subcommands into one
