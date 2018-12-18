@@ -8,3 +8,5 @@
 # Adjust buffer size for the stream reader to reduce memory usage
 
 # Bump the dependency to fix the compatibility issue with Python 3.12
+
+# Refactor error handling to use a custom exception hierarchy
