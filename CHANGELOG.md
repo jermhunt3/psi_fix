@@ -299,3 +299,6 @@
 
 ## 2018-12-12
 - Remove redundant check that was already covered by the validator
+
+## 2018-12-24
+- Correct the default value for the feature flag in production
