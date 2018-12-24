@@ -139,3 +139,5 @@ Some examples are given below:
 - Bump the dependency to fix the compatibility issue with Python 3.12
 
 - Remove the unused parameter that was left from an old refactor
+
+- Simplify the auth flow by using a single token source

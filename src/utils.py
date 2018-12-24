@@ -22,3 +22,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Add integration tests for the new export endpoint
