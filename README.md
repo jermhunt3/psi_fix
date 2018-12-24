@@ -141,3 +141,5 @@ Some examples are given below:
 - Remove the unused parameter that was left from an old refactor
 
 - Simplify the auth flow by using a single token source
+
+- Refactor exports so the public API is clearer and easier to use
