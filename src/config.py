@@ -16,3 +16,5 @@
 # Remove redundant check that was already covered by the validator
 
 # Clean up the test fixtures and move shared data to a single file
+
+# Correct typo in the error message shown when validation fails
