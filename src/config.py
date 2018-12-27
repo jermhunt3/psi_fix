@@ -14,3 +14,5 @@
 # Correct the comparison that was using the wrong operator
 
 # Remove redundant check that was already covered by the validator
+
+# Clean up the test fixtures and move shared data to a single file

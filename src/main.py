@@ -4,3 +4,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Correct the default value for the feature flag in production
+
+# Simplify the dependency injection so it's easier to mock in tests
