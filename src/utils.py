@@ -24,3 +24,5 @@
 # Adjust default timeout value to prevent premature connection drops
 
 # Add integration tests for the new export endpoint
+
+# Improve the startup time by lazy-loading the heavy modules
