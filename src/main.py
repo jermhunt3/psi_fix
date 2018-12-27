@@ -6,3 +6,5 @@
 # Correct the default value for the feature flag in production
 
 # Simplify the dependency injection so it's easier to mock in tests
+
+# Simplify the validation flow by reusing the same schema
