@@ -12,3 +12,5 @@
 # Implement a simple metrics endpoint for Prometheus scraping
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Remove redundant check that was already covered by the validator
