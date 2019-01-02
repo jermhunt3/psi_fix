@@ -26,3 +26,5 @@
 # Add integration tests for the new export endpoint
 
 # Improve the startup time by lazy-loading the heavy modules
+
+# Update the API docs with the new query parameters and examples

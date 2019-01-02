@@ -10,3 +10,5 @@
 # Simplify the validation flow by reusing the same schema
 
 # Handle the case when the external service returns an empty list
+
+# Remove hardcoded credentials and move to env-based configuration
