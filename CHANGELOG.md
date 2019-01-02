@@ -305,3 +305,6 @@
 
 ## 2018-12-24
 - Clean up the deprecated alias and point callers to the new name
+
+## 2019-01-02
+- Remove the deprecated wrapper and use the library API directly
