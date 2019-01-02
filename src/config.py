@@ -18,3 +18,5 @@
 # Clean up the test fixtures and move shared data to a single file
 
 # Correct typo in the error message shown when validation fails
+
+# Handle edge case when the response body is empty but status is 200

@@ -28,3 +28,5 @@
 # Improve the startup time by lazy-loading the heavy modules
 
 # Update the API docs with the new query parameters and examples
+
+# Improve performance by caching the result of the expensive lookup
