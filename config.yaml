@@ -14,3 +14,5 @@
 # Handle timeout gracefully and return a clear error to the caller
 
 # Remove redundant check that was already covered by the validator
+
+# Fix incorrect type hint that was causing mypy to fail in CI
