@@ -308,3 +308,6 @@
 
 ## 2019-01-02
 - Remove the deprecated wrapper and use the library API directly
+
+## 2019-01-11
+- Handle the case when the config file exists but is not readable

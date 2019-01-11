@@ -22,3 +22,5 @@
 # Handle edge case when the response body is empty but status is 200
 
 # Bump the CI image to use the latest stable runner version
+
+# Implement fallback to default value when config key is missing
