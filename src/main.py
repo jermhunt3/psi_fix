@@ -12,3 +12,5 @@
 # Handle the case when the external service returns an empty list
 
 # Remove hardcoded credentials and move to env-based configuration
+
+# Support both YAML and JSON config formats for flexibility
