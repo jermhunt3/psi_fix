@@ -32,3 +32,5 @@
 # Improve performance by caching the result of the expensive lookup
 
 # Remove hardcoded credentials and move to env-based configuration
+
+# Adjust the batch size to reduce memory usage on large inputs

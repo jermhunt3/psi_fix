@@ -314,3 +314,6 @@
 
 ## 2019-01-29
 - Refactor the client to use async context manager for the session
+
+## 2019-01-29
+- Improve the error recovery when the database connection is lost

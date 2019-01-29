@@ -24,3 +24,5 @@
 # Correct the timestamp format to use ISO 8601 for consistency
 
 # Bump the version and tag the release in the repo
+
+# Remove deprecated CLI flag and update docs to use the new option
