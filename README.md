@@ -143,3 +143,5 @@ Some examples are given below:
 - Simplify the auth flow by using a single token source
 
 - Refactor exports so the public API is clearer and easier to use
+
+- Update dependencies and resolve compatibility warning from pytest

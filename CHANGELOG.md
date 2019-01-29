@@ -311,3 +311,6 @@
 
 ## 2019-01-11
 - Handle the case when the config file exists but is not readable
+
+## 2019-01-29
+- Refactor the client to use async context manager for the session
