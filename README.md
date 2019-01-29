@@ -145,3 +145,5 @@ Some examples are given below:
 - Refactor exports so the public API is clearer and easier to use
 
 - Update dependencies and resolve compatibility warning from pytest
+
+- Clean up the TODO comments that were already addressed
