@@ -147,3 +147,5 @@ Some examples are given below:
 - Update dependencies and resolve compatibility warning from pytest
 
 - Clean up the TODO comments that were already addressed
+
+- Add integration tests for the new export endpoint
