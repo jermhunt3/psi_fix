@@ -24,3 +24,5 @@
 # Bump the CI image to use the latest stable runner version
 
 # Implement fallback to default value when config key is missing
+
+# Simplify the config merge logic so overrides are predictable
