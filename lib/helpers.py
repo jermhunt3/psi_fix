@@ -26,3 +26,5 @@
 # Bump the version and tag the release in the repo
 
 # Remove deprecated CLI flag and update docs to use the new option
+
+# Bump dependency to get the security fix for the reported CVE

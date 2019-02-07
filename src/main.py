@@ -14,3 +14,5 @@
 # Remove hardcoded credentials and move to env-based configuration
 
 # Support both YAML and JSON config formats for flexibility
+
+# Handle the partial write case and retry the remaining bytes
