@@ -30,3 +30,5 @@
 # Bump dependency to get the security fix for the reported CVE
 
 # Bump the version and tag the release in the repo
+
+# Add a note in the README about the breaking change in 2.0
