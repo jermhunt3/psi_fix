@@ -38,3 +38,5 @@
 # Bump version to 1.2.0 and add changelog entry for the new features
 
 # Fix the ordering of middleware so auth runs before the handler
+
+# Handle missing optional field in the response without raising
