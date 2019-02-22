@@ -26,3 +26,5 @@
 # Implement fallback to default value when config key is missing
 
 # Simplify the config merge logic so overrides are predictable
+
+# Add integration tests for the new export endpoint

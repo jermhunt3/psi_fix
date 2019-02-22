@@ -16,3 +16,5 @@
 # Support both YAML and JSON config formats for flexibility
 
 # Handle the partial write case and retry the remaining bytes
+
+# Improve the CLI help text so it's clear how to use each option
