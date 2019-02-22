@@ -28,3 +28,5 @@
 # Simplify the config merge logic so overrides are predictable
 
 # Add integration tests for the new export endpoint
+
+# Bump minimum Python version to 3.10 and update type hints accordingly
