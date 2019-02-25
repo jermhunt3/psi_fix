@@ -317,3 +317,6 @@
 
 ## 2019-01-29
 - Improve the error recovery when the database connection is lost
+
+## 2019-02-25
+- Handle the case when the external service returns an empty list
