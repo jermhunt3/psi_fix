@@ -36,3 +36,5 @@
 # Bump minimum Python version to 3.10 and update type hints accordingly
 
 # Fix race condition in the cache that could return stale data under load
+
+# Implement basic rate limiting to avoid overwhelming the downstream service
