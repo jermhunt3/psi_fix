@@ -149,3 +149,5 @@ Some examples are given below:
 - Clean up the TODO comments that were already addressed
 
 - Add integration tests for the new export endpoint
+
+- Support loading config from multiple files with later overriding earlier
