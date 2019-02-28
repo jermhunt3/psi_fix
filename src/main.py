@@ -18,3 +18,5 @@
 # Handle the partial write case and retry the remaining bytes
 
 # Improve the CLI help text so it's clear how to use each option
+
+# Implement a simple metrics endpoint for Prometheus scraping

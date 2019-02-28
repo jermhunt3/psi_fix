@@ -34,3 +34,5 @@
 # Add a note in the README about the breaking change in 2.0
 
 # Bump minimum Python version to 3.10 and update type hints accordingly
+
+# Fix race condition in the cache that could return stale data under load
