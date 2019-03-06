@@ -320,3 +320,6 @@
 
 ## 2019-02-25
 - Handle the case when the external service returns an empty list
+
+## 2019-03-06
+- Refactor exports so the public API is clearer and easier to use
