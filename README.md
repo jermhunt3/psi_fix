@@ -151,3 +151,5 @@ Some examples are given below:
 - Add integration tests for the new export endpoint
 
 - Support loading config from multiple files with later overriding earlier
+
+- Implement fallback to default value when config key is missing

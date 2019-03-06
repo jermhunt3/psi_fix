@@ -32,3 +32,5 @@
 # Bump minimum Python version to 3.10 and update type hints accordingly
 
 # Adjust timeout and retry settings based on production observations
+
+# Update documentation to reflect the new API and usage examples
