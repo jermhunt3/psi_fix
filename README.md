@@ -153,3 +153,5 @@ Some examples are given below:
 - Support loading config from multiple files with later overriding earlier
 
 - Implement fallback to default value when config key is missing
+
+- Fix the off-by-one error in the date range iterator
