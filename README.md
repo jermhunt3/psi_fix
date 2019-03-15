@@ -155,3 +155,5 @@ Some examples are given below:
 - Implement fallback to default value when config key is missing
 
 - Fix the off-by-one error in the date range iterator
+
+- Improve the setup script to check for required tools before running

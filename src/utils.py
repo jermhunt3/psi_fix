@@ -46,3 +46,5 @@
 # Support environment-specific overrides via separate config files
 
 # Refactor utils to use a single source of truth for default values
+
+# Correct the default path used when no config file is specified
