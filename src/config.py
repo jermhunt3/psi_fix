@@ -36,3 +36,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Implement proper backoff with jitter for the retry logic
+
+# Clean up unused imports and fix formatting to match the project style guide

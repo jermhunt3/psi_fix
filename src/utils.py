@@ -48,3 +48,5 @@
 # Refactor utils to use a single source of truth for default values
 
 # Correct the default path used when no config file is specified
+
+# Add proper error handling for invalid config so the app doesn't crash on startup

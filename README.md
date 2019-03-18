@@ -157,3 +157,5 @@ Some examples are given below:
 - Fix the off-by-one error in the date range iterator
 
 - Improve the setup script to check for required tools before running
+
+- Remove the feature flag now that the feature is fully rolled out
