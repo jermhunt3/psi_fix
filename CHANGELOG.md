@@ -329,3 +329,6 @@
 
 ## 2019-03-18
 - Improve the default config so it works out of the box for dev
+
+## 2019-03-18
+- Remove obsolete workaround now that the upstream bug is fixed
