@@ -20,3 +20,5 @@
 # Improve the CLI help text so it's clear how to use each option
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Refactor the main entry point to make it easier to test

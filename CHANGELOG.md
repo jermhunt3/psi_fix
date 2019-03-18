@@ -326,3 +326,6 @@
 
 ## 2019-03-18
 - Support passing options through the config file as well as CLI
+
+## 2019-03-18
+- Improve the default config so it works out of the box for dev
