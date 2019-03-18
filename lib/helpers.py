@@ -42,3 +42,5 @@
 # Clean up debug print statements before the release
 
 # Correct the comparison that was using the wrong operator
+
+# Refactor exports so the public API is clearer and easier to use

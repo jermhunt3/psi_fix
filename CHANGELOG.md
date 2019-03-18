@@ -323,3 +323,6 @@
 
 ## 2019-03-06
 - Refactor exports so the public API is clearer and easier to use
+
+## 2019-03-18
+- Support passing options through the config file as well as CLI
