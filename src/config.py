@@ -38,3 +38,5 @@
 # Implement proper backoff with jitter for the retry logic
 
 # Clean up unused imports and fix formatting to match the project style guide
+
+# Correct the logic that determined whether to use cache or not

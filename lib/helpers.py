@@ -44,3 +44,5 @@
 # Correct the comparison that was using the wrong operator
 
 # Refactor exports so the public API is clearer and easier to use
+
+# Refactor error handling to use a custom exception hierarchy
