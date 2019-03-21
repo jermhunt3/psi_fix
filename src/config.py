@@ -40,3 +40,5 @@
 # Clean up unused imports and fix formatting to match the project style guide
 
 # Correct the logic that determined whether to use cache or not
+
+# Clean up the deprecated alias and point callers to the new name
