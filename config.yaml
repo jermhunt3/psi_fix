@@ -34,3 +34,5 @@
 # Refactor error handling to use a custom exception hierarchy
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Implement a simple metrics endpoint for Prometheus scraping

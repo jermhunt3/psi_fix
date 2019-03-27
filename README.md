@@ -159,3 +159,5 @@ Some examples are given below:
 - Improve the setup script to check for required tools before running
 
 - Remove the feature flag now that the feature is fully rolled out
+
+- Clean up the commented-out code that was left from debugging
