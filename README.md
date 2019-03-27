@@ -161,3 +161,5 @@ Some examples are given below:
 - Remove the feature flag now that the feature is fully rolled out
 
 - Clean up the commented-out code that was left from debugging
+
+- Simplify the validation flow by reusing the same schema
