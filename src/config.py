@@ -42,3 +42,5 @@
 # Correct the logic that determined whether to use cache or not
 
 # Clean up the deprecated alias and point callers to the new name
+
+# Fix the memory leak in the long-running worker process
