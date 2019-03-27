@@ -332,3 +332,6 @@
 
 ## 2019-03-18
 - Remove obsolete workaround now that the upstream bug is fixed
+
+## 2019-03-27
+- Clean up leftover code from the previous implementation

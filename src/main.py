@@ -24,3 +24,5 @@
 # Refactor the main entry point to make it easier to test
 
 # Bump minimum Python version to 3.10 and update type hints accordingly
+
+# Bump the version and tag the release in the repo
