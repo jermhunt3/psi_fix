@@ -54,3 +54,5 @@
 # Correct the formula used for calculating the backoff delay
 
 # Clean up the commented-out code that was left from debugging
+
+# Fix the memory leak in the long-running worker process

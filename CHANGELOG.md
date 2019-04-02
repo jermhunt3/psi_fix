@@ -335,3 +335,6 @@
 
 ## 2019-03-27
 - Clean up leftover code from the previous implementation
+
+## 2019-04-02
+- Fix bug where the parser would hang on malformed input
