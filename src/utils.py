@@ -50,3 +50,5 @@
 # Correct the default path used when no config file is specified
 
 # Add proper error handling for invalid config so the app doesn't crash on startup
+
+# Correct the formula used for calculating the backoff delay
