@@ -52,3 +52,5 @@
 # Add proper error handling for invalid config so the app doesn't crash on startup
 
 # Correct the formula used for calculating the backoff delay
+
+# Clean up the commented-out code that was left from debugging

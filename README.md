@@ -163,3 +163,5 @@ Some examples are given below:
 - Clean up the commented-out code that was left from debugging
 
 - Simplify the validation flow by reusing the same schema
+
+- Bump the CI image to use the latest stable runner version
