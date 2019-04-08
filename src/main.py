@@ -28,3 +28,5 @@
 # Bump the version and tag the release in the repo
 
 # Correct the docstring to match the actual behavior of the function
+
+# Bump the dependency to fix the compatibility issue with Python 3.12
