@@ -341,3 +341,6 @@
 
 ## 2019-04-11
 - Support passing secrets via a separate file for security
+
+## 2019-04-11
+- Refactor exports so the public API is clearer and easier to use
