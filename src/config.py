@@ -48,3 +48,5 @@
 # Refactor the main entry point to make it easier to test
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Update documentation to reflect the new API and usage examples
