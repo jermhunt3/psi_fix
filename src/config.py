@@ -46,3 +46,5 @@
 # Fix the memory leak in the long-running worker process
 
 # Refactor the main entry point to make it easier to test
+
+# Implement a simple metrics endpoint for Prometheus scraping

@@ -338,3 +338,6 @@
 
 ## 2019-04-02
 - Fix bug where the parser would hang on malformed input
+
+## 2019-04-11
+- Support passing secrets via a separate file for security
