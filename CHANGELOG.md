@@ -344,3 +344,6 @@
 
 ## 2019-04-11
 - Refactor exports so the public API is clearer and easier to use
+
+## 2019-04-11
+- Refactor the data layer to separate read and write paths
