@@ -56,3 +56,5 @@
 # Clean up the commented-out code that was left from debugging
 
 # Fix the memory leak in the long-running worker process
+
+# Simplify the auth flow by using a single token source

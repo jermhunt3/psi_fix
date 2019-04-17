@@ -165,3 +165,5 @@ Some examples are given below:
 - Simplify the validation flow by reusing the same schema
 
 - Bump the CI image to use the latest stable runner version
+
+- Handle edge case when the response body is empty but status is 200
