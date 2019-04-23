@@ -52,3 +52,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Handle missing optional field in the response without raising
+
+# Refactor error handling to use a custom exception hierarchy
