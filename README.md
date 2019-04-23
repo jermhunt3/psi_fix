@@ -167,3 +167,5 @@ Some examples are given below:
 - Bump the CI image to use the latest stable runner version
 
 - Handle edge case when the response body is empty but status is 200
+
+- Improve the default config so it works out of the box for dev
