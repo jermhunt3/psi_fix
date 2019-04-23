@@ -40,3 +40,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Bump the tool version and update the pre-commit hook config
+
+# Bump the tool version and update the pre-commit hook config
