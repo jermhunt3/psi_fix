@@ -347,3 +347,6 @@
 
 ## 2019-04-11
 - Refactor the data layer to separate read and write paths
+
+## 2019-04-23
+- Improve error message when the required env var is not set
